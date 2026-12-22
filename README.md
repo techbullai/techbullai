@@ -1,6 +1,6 @@
 # TechBullAI
 
-Welcome to [TechBullAI](https://techbullai.com/), a practical home for clear guidance on artificial intelligence, home networking and everyday technology. The main [TechBullAI](https://techbullai.com/) website publishes original guides and reviews that explain new tools in plain language, highlight the trade-offs that matter and help readers make confident decisions without unnecessary jargon.
+Welcome to TechBullAI, a practical home for clear guidance on artificial intelligence, home networking and everyday technology. Explore our [AI and technology guides](https://techbullai.com/) for original guides and reviews that explain new tools in plain language, highlight the trade-offs that matter and help readers make confident decisions without unnecessary jargon.
 
 ## Start with TechBullAI guides
 
@@ -10,4 +10,4 @@ Welcome to [TechBullAI](https://techbullai.com/), a practical home for clear gui
 
 ## More from TechBullAI
 
-Browse the [TechBullAI official hub](https://sites.google.com/view/techbullai-official/home), read updates on [TechBullAI on Blogger](https://techbullai-official.blogspot.com/), or visit [TechBullAI on WordPress](https://techbullai.wordpress.com/). For the full library, head to [TechBullAI](https://techbullai.com/).
+Browse the [TechBullAI official hub](https://sites.google.com/view/techbullai-official/home), read updates on [TechBullAI on Blogger](https://techbullai-official.blogspot.com/), or visit [TechBullAI on WordPress](https://techbullai.wordpress.com/). For the full library, head to TechBullAI.
